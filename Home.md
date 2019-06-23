@@ -1,0 +1,1 @@
+JMS is a CMS based on Angular that is fully configurable through JSON schemas.
