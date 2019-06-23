@@ -36,12 +36,35 @@ Below is the layout definition:
   instance: {
     segments: InstanceSegment[];
   };
+  sortModule?: SortModule;
 }
 ```
 
 **Table Column**
 
+```ts
+{
+  /**
+   * This flags indicates that the column
+   * should be turned in to a form control
+   * if it's true the key property needs
+   * to be a string
+   */
+  control?: boolean;
+
+  key: string | string[];
+  label?: string;
+  pipe?: PipeType;
+  pipeArguments?: any[];
+  sortable?: boolean;
+  join?: string;
+  nestedColumns?: NestedTableColumn[];
+}
+```
+
 **Instance Segments**
+
+**Sort Module**
 
 ### Example
 
