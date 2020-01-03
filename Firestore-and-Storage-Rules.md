@@ -18,10 +18,10 @@ You might add:
 
 This states that `my-collection` can be read by anyone and wrote to by users that have write access for this collection configured in the dashboard.
 
-Read more about rules here:
+Read more about firestore rules here:
 https://firebase.google.com/docs/firestore/security/get-started
 
 `storage.rules` need to be configured before you can start uploading files, initially they are set up to allow reads but prevent writes altogether. 
 
-Read more about rules here:
+Read more about storage rules here:
 https://firebase.google.com/docs/storage/security/start
