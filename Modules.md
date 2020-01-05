@@ -90,11 +90,11 @@ what component is used to represent the field in the form. The `ModuleDefinition
 
 ```JSON
 {
-  "/name": {
+  "name": {
     "label": "Name",
     "defaultValue": "John"
   },
-  "/age": {
+  "age": {
     "label": "Age",
     "component": {
       "type": "slider"
