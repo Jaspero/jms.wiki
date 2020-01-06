@@ -4,13 +4,62 @@ There are two ways to control navigation items in the layout. If a `settings/lay
 
 This is the schema for the `settings/layout` document. 
 
-```
+```json
 {
+  "definitions": {
+    "item": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string"
+        },
+        "icon": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["expandable", "expanded", "link", "empty"]
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/item"
+          }
+        },
+        "authorization": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "label"
+      ]
+    }
+  },
   "properties": {
-    "navigation": {}
+    "navigation": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/item"
+      }
+    }
   }
 }
 ```
+
+If navigation items exist they are used rather then the modules. Both the `layout/order` and `layout/icon` values from a module are ignored.
+
+### Navigation Types
+
+- __expandable__ - A navigation segment intended to always have `children` that can be expanded/collapsed to show its children. The item doesn't need a `value` property and it's ignored if present. Clicking on the item toggles its expanded state.
+- __expanded__ - Unlike `expandable` this type is always `expanded` and can't be toggled. It can also optionally have a `value` in which case it acts like a `link` as well. 
+- __link__ - A navigation item that is a link pointing to the `value`.
+-__empty__ - A navigation item that has no interaction.
 
 ## Modules
 
