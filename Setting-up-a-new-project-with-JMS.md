@@ -7,5 +7,5 @@ This will clone your project, create a remote origin called "jms" and merge in j
 You can also use it to start from flavor branches by adding `-m [some-branch]`. To start from a workspace configured for multiple projects in angular you can run: 
 
 ```
-npx @jaspero/quick-remote r Jaspero/jms -m flavor/mw -p [your-project]
+npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 ```
