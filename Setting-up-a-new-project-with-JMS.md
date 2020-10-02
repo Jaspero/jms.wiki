@@ -4,7 +4,7 @@ A great way to start a new project from a branch of jms is to use [@jaspero/quic
 npx @jaspero/quick-remote r Jaspero/jms -p [your-project]
 ```
 
-If you don't have [npx](https://www.npmjs.com/package/npx) installed globally you can run `npm i -g npx`.
+__note:__ If you don't have [npx](https://www.npmjs.com/package/npx) installed globally you can run `npm i -g npx`.
 
 This will clone your project, create a remote origin called "jms" and merge in jms/master.
 You can also use it to start from flavor branches by adding `-m [some-branch]`. To start from a workspace configured for multiple projects in angular you can run: 
@@ -13,7 +13,7 @@ You can also use it to start from flavor branches by adding `-m [some-branch]`. 
 npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 ```
 
-## Firebase Requirements
+## Firebase Project Requirements
 
 - Firestore
 - Storage (you could get away without setting this up in case you don't need file storage)
@@ -29,8 +29,7 @@ Before starting make sure you have a Firebase project created along with at leas
 2. Add the service account to `setup/serviceAccountKey.json`
 3. Run `npm ci` in `setup/`
 4. Update the initial list of users and roles. Make sure to add your email to the list. 
-5. Either enable google or facebook as a third party auth provider or email/password in the firebase dashboard under Authentication. If you're going to authenticate with email/password create
-an account with your email before logging in. 
+5. Either enable google or facebook as a third party auth provider or email/password in the firebase dashboard under Authentication. If you're going to authenticate with email/password create an account with your email before logging in. 
 6. Run `node setup.js` to update Firestore.
 
 ## Defining Modules in Setup Script
