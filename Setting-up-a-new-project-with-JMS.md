@@ -18,6 +18,13 @@ npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 - Firestore
 - Storage (you could get away without setting this up in case you don't need file storage)
 
+### Enabling Email Templates
+
+In order to support different urls for different actions (such as reset-password, mfa, verify-email... [read more here](https://console.firebase.google.com/u/1/project/jaspero-jms/authentication/emails)) we use a rest cloud function [source](https://github.com/Jaspero/jms/blob/master/functions/src/rest/action-controller.ts). The url of this funciton needs to be set as the action URL 
+in your firebase project.
+
+The function reads the continue url and forward the request along with all query params to it.
+
 ## Setup Script 
 
 The setup script located in `setup/setup.js` is intended to hasten the installation of
