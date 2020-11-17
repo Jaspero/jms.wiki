@@ -17,6 +17,7 @@ npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 
 - Firestore
 - Storage (you could get away without setting this up in case you don't need file storage)
+- In order to user MFA you'll need to enable SMS verification for your GCE project [here](https://console.cloud.google.com/customer-identity/mfa?authuser=1&_ga=2.3796469.490524672.1605569660-1421419803.1575324252&_gac=1.27825230.1605277660.Cj0KCQiA-rj9BRCAARIsANB_4ACnZJzvNPaymGZ_qRYpnzAuU8u5I0QrVXA_K4jdi4eQSzkHW3OZOhsaAmA3EALw_wcB).
 
 ### Enabling Email Templates
 
