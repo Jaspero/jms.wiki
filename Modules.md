@@ -70,7 +70,7 @@ Below is the layout definition:
 
 ## Definitions
 
-This configuration is sued for defining addition field based options. Changing the label or
+This configuration is used for defining additional field based options. Changing the label or
 what component is used to represent the field in the form. The `ModuleDefinition` looks like this:
 
 | Property     | Type   | Description                                                                                                                                              | Default                                        |
@@ -78,7 +78,7 @@ what component is used to represent the field in the form. The `ModuleDefinition
 | label        | string | Label of the field                                                                                                                                       | uses the name of the property                  |
 | hint         | string | Shows a hint below the field if defined                                                                                                                  | -                                              |
 | defaultValue | any    | What the value of the field should be if empty                                                                                                           | -                                              |
-| component    | object | `{type: string, configuration: any}` - The `type` defines the field to use and the `configuration` is used for any additional component specific options | What ever is the default for the property type |
+| component    | object | `{type: string, configuration: any}` - The `type` defines the field to use and the `configuration` is used for any additional component specific options | Whatever is the default for the property type |
 
 **Component Types**
 
