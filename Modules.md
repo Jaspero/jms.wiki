@@ -102,3 +102,41 @@ what component is used to represent the field in the form. The `ModuleDefinition
   }
 }
 ```
+
+## Subcollections
+
+It's possible to define a module for a subcollection (this is mostly relevant in firestore). 
+A subcollection module is defined in the exact same way as a collection module. The only exception being
+what the id property should be. Instead of being the name of the collection, when defining the id for a subcollection
+it should be in the following format `[collectionId]~{document}-[subCollectionId]`. We use `~` instead of `/` because `/` in firestore
+results in subcollections being created. 
+
+### Example
+
+The following defines a module for the `notes` subcollection on each user document.
+
+```
+{
+  id: 'users~{documentId}~notes',
+  name: 'User Notes',
+  layout: {
+    authorization: {
+      read: ['admin'],
+      write: ['admin']
+    },
+    table: {
+      tableColumns: [
+        {
+          key: '/note',
+          label: 'Note'
+        }
+      ]
+    }
+  },
+  schema: {
+    properties: {
+      note: {type: 'string'}
+    }
+  }
+}
+```
