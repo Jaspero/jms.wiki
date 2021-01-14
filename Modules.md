@@ -118,11 +118,11 @@ The following defines a module for the `notes` subcollection on each user docume
 {
   id: 'users~{docId}~notes',
   name: 'User Notes',
+  authorization: {
+    read: ['admin'],
+    write: ['admin']
+  },
   layout: {
-    authorization: {
-      read: ['admin'],
-      write: ['admin']
-    },
     table: {
       tableColumns: [
         {
