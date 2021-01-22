@@ -107,7 +107,7 @@ what component is used to represent the field in the form. The `ModuleDefinition
 
 It's possible to define a module for a subcollection (this is mostly relevant in firestore). 
 A subcollection module is defined in the exact same way as a collection module. The only exception being
-what the id property should be. Instead of being the name of the collection, it should be in the following format `[collectionId]~{docId}-[subCollectionId]`. We use `~` instead of `/` because `/` in firestore
+what the id property should be. Instead of being the name of the collection, it should be in the following format `[collectionId]~{docId}~[subCollectionId]`. We use `~` instead of `/` because `/` in firestore
 results in subcollections being created. It's also important that the `{docId}` segment is exactly that since we use that lookup when replacing it with the actual document id.
 
 ### Example
