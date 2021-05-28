@@ -139,6 +139,59 @@ The following defines a module for the `notes` subcollection on each user docume
     }
   }
 }
+
+```
+## CollectionGroup
+
+It's possible to define a module for a collectionGroup (group all specific subcollection documents). 
+A collection group module is defined in the exact same way as a collection module and a subcollection module. The only exception is defining `collectionGroup` flag. Name of subcollection needs to be unique and firestore rule needs to be defined.
+
+### Firestore rules
+```
+match /{allCollections=**}/notes/{id} {
+  allow read: if true;
+  allow write: if true;
+}
+```
+
+### Example
+
+The following defines a module for all `notes` of all users.
+
+```
+{
+  id: 'notes',
+  name: 'Users Notes',
+  collectionGroup: true,
+  authorization: {
+    read: ['admin'],
+    write: ['admin']
+  },
+  layout: {
+    table: {
+      tableColumns: [
+        {
+          key: '/note',
+          label: 'Note'
+        },
+        {
+          key: '/ref',
+          label: 'User link',
+          pipe: ['custom'],
+          pipeArguments: {
+            0: 'value => `<a class="link" href="/m/users/single/${value.parent.parent.id}" target="_blank">${value.parent.parent.id}</a>`'
+          }
+        }
+      ]
+    }
+  },
+  schema: {
+    properties: {
+      id: {type: 'string'},
+      note: {type: 'string'}
+    }
+  }
+}
 ```
 
 ## Auto-Save
