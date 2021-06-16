@@ -3,3 +3,11 @@ Flavor branches are branches with various adjustments to the core project, for i
 ## [flavor/mw](https://github.com/Jaspero/jms/tree/flavor/mw)
 
 This branch has an adjusted client project structure that (unlike the core project) has Angular configured for multiple workflows.
+
+## [flavor/mw/blog](https://github.com/Jaspero/jms/tree/flavor/mw/blog)
+
+This branch features a complete blog example on top of the mw branch. It includes a number of [Jaspero/schema-forms](https://github.com/Jaspero/schema-forms) plugins:
+
+- [WYSIWYG](https://github.com/Jaspero/schema-forms#tinymce-wysiwyg-editor)
+- [Page Builder](https://github.com/Jaspero/schema-forms#page-builder)
+- [Form UI](https://github.com/Jaspero/schema-forms#form-ui)
