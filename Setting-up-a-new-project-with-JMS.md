@@ -1,3 +1,7 @@
+## Set Up With [jms-cli](https://github.com/Jaspero/jms-cli)
+
+## Set Up With [quick-remote](https://github.com/Jaspero/quick-remote)
+
 A great way to start a new project from a branch of jms is to use [@jaspero/quick-remote](https://github.com/Jaspero/quick-remote).
 
 ```
