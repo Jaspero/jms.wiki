@@ -1,8 +1,8 @@
-There are two ways to control navigation items in the layout. If a `settings/layout` document exists and it has a `navigation` property it's used for defining what items are shown in the navigation. If that's not the case all of the modules are listed in the navigation. 
+The client apps layout is controlled in `client/src/environments/static-config.ts`
 
 ## Layout Document
 
-This is the schema for the `settings/layout` document. 
+This is the schema for the `navigation` object. 
 
 ```json
 {
@@ -52,15 +52,9 @@ This is the schema for the `settings/layout` document.
 }
 ```
 
-If navigation items exist they are used rather then the modules. Both the `layout/order` and `layout/icon` values from a module are ignored.
-
 ### Navigation Types
 
 - __expandable__ - A navigation segment intended to always have `children` that can be expanded/collapsed to show its children. The item doesn't need a `value` property and it's ignored if present. Clicking on the item toggles its expanded state.
 - __expanded__ - Unlike `expandable` this type is always `expanded` and can't be toggled. It can also optionally have a `value` in which case it acts like a `link` as well. 
 - __link__ - A navigation item that is a link pointing to the `value`.
 -__empty__ - A navigation item that has no interaction.
-
-## Modules
-
-When no `settings/layout` exists or its `navigation` property is missing all of the modules are listed instead. The system shows the icon defined in `layout/icon` or the default `folder_open` icon. Modules in the layout are ordered based on the value of the `layout/order` property.
