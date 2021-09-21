@@ -49,3 +49,4 @@ Name may be misleading, actual dynamic filter implementation is not available.
 
 - Conditional segments, like "show" are edited in layout while disabling field is done in definitions
 - columnsDesktop defined in definitions, not layout
+- Add breadcrumbs on single instance
