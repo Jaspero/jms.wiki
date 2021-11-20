@@ -23,6 +23,10 @@ npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 - Storage (you could get away without setting this up in case you don't need file storage)
 - In order to user MFA you'll need to enable SMS verification for your GCE project [here](https://console.cloud.google.com/customer-identity/mfa?authuser=1&_ga=2.3796469.490524672.1605569660-1421419803.1575324252&_gac=1.27825230.1605277660.Cj0KCQiA-rj9BRCAARIsANB_4ACnZJzvNPaymGZ_qRYpnzAuU8u5I0QrVXA_K4jdi4eQSzkHW3OZOhsaAmA3EALw_wcB).
 
+### Storage rules
+
+Depending on your project you might need to adjust `storage.rules` by default they make root and generated folder files publicly available for reading and open to admins for writing. You can find instructions for updating them [here](https://firebase.google.com/docs/storage/security/get-started).
+
 ### Enabling Email Templates
 
 In order to support different urls for different actions (such as reset-password, mfa, verify-email... [read more here](https://console.firebase.google.com/u/1/project/jaspero-jms/authentication/emails)) we use a rest cloud function [source](https://github.com/Jaspero/jms/blob/master/functions/src/rest/action-controller.ts). The url of this funciton needs to be set as the action URL 
@@ -43,9 +47,3 @@ Before starting make sure you have a Firebase project created along with at leas
 4. Update the initial list of users and roles. Make sure to add your email to the list. 
 5. Either enable google or facebook as a third party auth provider or email/password in the firebase dashboard under Authentication. If you're going to authenticate with email/password create an account with your email before logging in. 
 6. Run `node setup.js` to update Firestore.
-
-## Defining Modules in Setup Script
-
-Instead of using the modules editor in JMS you can define your modules through `setup.js`. They will be persisted to Firestore when ever you run `node setup.js`. 
-
-__note:__ Keep in mind that the entire document for a module is replaced in this way. Meaning if you edited the module subsequently through JMS those changes would be lost.
