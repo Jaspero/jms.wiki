@@ -33,6 +33,8 @@ In order to support different urls for different actions (such as reset-password
 in your firebase project.
 
 The function reads the continue url and forward the request along with all query params to it.
+Emails are sent through sendgrid so a sendgrid account will be required and a api key needs to be added to `prod.sendgrid.key` and `dev.sendgrid.key` in functions. 
+Additionally a `prod.esecret` and `dev.esecret` needs to be added. This is for generating custom tokens to get around the 1 day expiration date on firebase custom tokens.
 
 ## Setup Script 
 
