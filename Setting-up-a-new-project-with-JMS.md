@@ -36,6 +36,12 @@ The function reads the continue url and forward the request along with all query
 Emails are sent through sendgrid so a sendgrid account will be required and a api key needs to be added to `prod.sendgrid.key` and `dev.sendgrid.key` in functions. 
 Additionally a `prod.esecret` and `dev.esecret` needs to be added. This is for generating custom tokens to get around the 1 day expiration date on firebase custom tokens.
 
+### Enabling Impersonation
+
+JMS includes an impersonation function which lets admins impersonate (log in as) any other user of the platform. Before it can be used on a new project you will need to enable IAM Service Account Credentials in your google cloud console. You can do that by visiting the link https://console.developers.google.com/apis/api/iamcredentials.googleapis.com/overview?project=[PROJECT_ID].
+
+You will also need to add the `iam.serviceAccounts.signBlob` permission to your default service account (the one the Cloud Functions uses).
+
 ## Setup Script 
 
 The setup script located in `setup/setup.js` is intended to hasten the installation of
