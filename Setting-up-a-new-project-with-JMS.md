@@ -40,7 +40,7 @@ Additionally a `prod.esecret` and `dev.esecret` needs to be added. This is for g
 
 JMS includes an impersonation function which lets admins impersonate (log in as) any other user of the platform. Before it can be used on a new project you will need to enable IAM Service Account Credentials in your google cloud console. You can do that by visiting the link https://console.developers.google.com/apis/api/iamcredentials.googleapis.com/overview?project=[PROJECT_ID].
 
-You will also need to add the `iam.serviceAccounts.signBlob` permission to your default service account (the one the Cloud Functions uses).
+You will also need to add the `iam.serviceAccounts.signBlob` permission to your default service account (the one the Cloud Functions uses). By default this service account will have the role "App Engine default service account" and you'll want to additionally give it the "Service Account Token Creator" role (it includes the `iam.serviceAccounts.signBlob` permission).
 
 ## Setup Script 
 
