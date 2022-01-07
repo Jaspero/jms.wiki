@@ -25,10 +25,10 @@ npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 
 ### Action Controller
 
-We have a special rest function `actionController`. This is the only one that isn't deployed as part of the `cms` grouping. We use it as a handler for all of the email actions 
+We have a special rest function `actionController`. This is the only one that isn't deployed as part of the `cms` grouping. We use it as a "Action URL" for all of the email actions. This gives us some control over the destination where users are taken in actions like password reset. 
+To set this up you will need to go to your firebase console, navigate to templates and change the "Action URL" to https://[cms-url]/actionController.
 
-
-https://us-central1-jaspero-jms.cloudfunctions.net/actionController
+In addition we also rewrite `/handler` to `actionController` in `firebase.json`. This gives us a nice clear url for all of the email actions.
 
 ### Storage rules
 
