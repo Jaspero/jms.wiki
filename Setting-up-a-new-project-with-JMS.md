@@ -23,6 +23,13 @@ npx @jaspero/quick-remote r Jaspero/jms -b flavor/mw -p [your-project]
 - Storage (you could get away without setting this up in case you don't need file storage)
 - In order to user MFA you'll need to enable SMS verification for your GCE project [here](https://console.cloud.google.com/customer-identity/mfa?authuser=1&_ga=2.3796469.490524672.1605569660-1421419803.1575324252&_gac=1.27825230.1605277660.Cj0KCQiA-rj9BRCAARIsANB_4ACnZJzvNPaymGZ_qRYpnzAuU8u5I0QrVXA_K4jdi4eQSzkHW3OZOhsaAmA3EALw_wcB).
 
+### Action Controller
+
+We have a special rest function `actionController`. This is the only one that isn't deployed as part of the `cms` grouping. We use it as a handler for all of the email actions 
+
+
+https://us-central1-jaspero-jms.cloudfunctions.net/actionController
+
 ### Storage rules
 
 Depending on your project you might need to adjust `storage.rules` by default they make root and generated folder files publicly available for reading and open to admins for writing. You can find instructions for updating them [here](https://firebase.google.com/docs/storage/security/get-started).
