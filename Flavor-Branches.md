@@ -2,7 +2,9 @@ Flavor branches are branches with various adjustments to the core project, for i
 
 ## Multi-project [flavor/mw](https://github.com/Jaspero/jms/tree/flavor/mw)
 
-This branch has an adjusted client project structure that (unlike the core project) has Angular configured for multiple workflows.
+This branch has an adjusted client project structure that (unlike the core project) has Angular configured for multiple projects.
+
+**Note:** This is now the `main` branch. We couldn't find a good reason why not to always prefer the multiple project setup even if it's ultimately a single project in the repo.
 
 ## Blog [flavor/mw-blog](https://github.com/Jaspero/jms/tree/flavor/mw/blog)
 
