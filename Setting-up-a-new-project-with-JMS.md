@@ -1,6 +1,22 @@
-## Set Up With [jms-cli](https://github.com/Jaspero/jms-cli)
+## Set Up With [@jaspero/cli](https://github.com/Jaspero/cli)
 
-## Set Up With [quick-remote](https://github.com/Jaspero/quick-remote)
+Our CLI is intended to provide the quickest way to set up a new project from JMS.
+
+First install it by running: 
+
+```
+npm i -g @jaspero/cli
+```
+
+Now you can use it to set up a new/existing firebase project and github repo for JMS.
+
+```
+jaspero jms init
+```
+
+Follow the on screen instructions as they guide you through the set up.
+
+## Set Up With [@jaspero/quick-remote](https://github.com/Jaspero/quick-remote)
 
 A great way to start a new project from a branch of jms is to use [@jaspero/quick-remote](https://github.com/Jaspero/quick-remote).
 
