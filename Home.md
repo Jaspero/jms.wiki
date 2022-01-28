@@ -3,6 +3,7 @@ JMS is a CMS based on Angular that is fully configurable through JSON schemas.
 ## Getting started
 
 - [Running Locally](https://github.com/Jaspero/jms/wiki/Running-Locally)
+- [Debugging](https://github.com/Jaspero/jms/wiki/Debugging)
 - [Setting up a new project with JMS](https://github.com/Jaspero/jms/wiki/Setting-up-a-new-project-with-JMS)
 - [Flavor Branches](https://github.com/Jaspero/jms/wiki/Flavor-Branches)
 - [Firestore and Storage Rules](https://github.com/Jaspero/jms/wiki/Firestore-and-Storage-Rules)
