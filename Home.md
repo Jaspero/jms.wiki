@@ -23,5 +23,6 @@ JMS is a CMS based on Angular that is fully configurable through JSON schemas.
 We try to provide an update guide for every big change to the platform.
 Each document assumes you're updating from the previous major version (relative to the document).
 
+- [v6](https://github.com/Jaspero/jms/wiki/Migrating-to-v6)
 - [v5](https://github.com/Jaspero/jms/wiki/Migrating-to-v5)
 - [v4](https://github.com/Jaspero/jms/wiki/Migrating-to-v4)
