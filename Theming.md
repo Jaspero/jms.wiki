@@ -39,6 +39,7 @@ Sidebar :
    - accent : this color accentuates the icons
    - active : the color of active links, also the background color of icons which allows for a slick and modern design
    - hover : the color used for the hover effect when you mouse over links in the sidebar
+   - position : adjusts the position of the sidebar using calculations (0 = left, 1 = right)
 
 
 
