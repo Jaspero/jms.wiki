@@ -31,13 +31,21 @@ Backdrop : The color of the background
 
 
 Sidebar
+
     width - the width of the sidebar on desktop monitors
+
     width-mob - the width of the sidebar on mobile
+
     scaling - content is scaled based on the number that you set here, calculations are done automatically without needing to adjust css
+
     theme - background color of the sidebar
+
     contrast - contrast color for the sidebar, this is the color of the text
+
     accent - this color accentuates the icons
+
     active - the color of active links, also the background color of icons which allows for a slick and modern design
+
     hover - the color used for the hover effect when you mouse over links in the sidebar
 
 
