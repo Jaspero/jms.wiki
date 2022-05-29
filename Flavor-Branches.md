@@ -14,3 +14,12 @@ This branch features a complete blog example on top of the mw branch. It include
 - [Page Builder](https://github.com/Jaspero/schema-forms#page-builder)
 - [Form UI](https://github.com/Jaspero/schema-forms#form-ui)
 - [Code Editor](https://github.com/Jaspero/schema-forms#monaco-editor)
+
+## Static site with Svelte [flavor/static-svelte](https://github.com/Jaspero/jms/tree/flavor/static-svelte)
+
+A blog example using our [Page Builder](https://github.com/Jaspero/schema-forms#page-builder) in combination with [SvelteKit](https://kit.svelte.dev/). The website is completely static and uses [web components](https://www.webcomponents.org/) for dynamic functionality. 
+
+There are a number of caveats you need to be aware of when working with this flavor.
+- The page builder compiles each individual block on the front end before being saved to the database. This means that any changes you make to blocks won't be in effect on the website until the blocks are recompiled by going in to a page in the CMS and triggering save.
+- Web components are their own project in the branch in the folder `web-components`. When ever changing something there you'll need to run `build:elements` for it to take effect in the website and cms. This script builds the elements and then copies them in to each project.
+- When adding new web components you'll need to add the script for it in `client\projects\cms\src\index.html` so that they are loaded for the CMS.
