@@ -40,10 +40,10 @@ gcloud projects add-iam-policy-binding yourproject \
 
 ## Custom Services for Modules
 
-It's often useful to be able to use a different service for a particular module. By default for generating an overview view JMS uses [`DefaultOverviewService`]() and for the single view it uses [`DefaultSingleService`](). 
+It's often useful to be able to use a different service for a particular module. By default for generating an overview view JMS uses [`DefaultOverviewService`](https://github.com/Jaspero/jms/blob/main/client/projects/cms/src/app/modules/dashboard/modules/module-instance/services/default-overview.service.ts) and for the single view it uses [`DefaultSingleService`](https://github.com/Jaspero/jms/blob/main/client/projects/cms/src/app/modules/dashboard/modules/module-instance/services/default-single.service.ts). 
 You can follow the steps below in order to use a different service for either:
-1. Create a new service that implements either [`OverviewService`]() or [`SingleService`](). 
-2. Provide the service in [`ModuleInstanceModule`]() like so:
+1. Create a new service that implements either [`OverviewService`](https://github.com/Jaspero/jms/blob/main/client/projects/cms/src/app/modules/dashboard/modules/module-instance/interfaces/overview-service.interface.ts) or [`SingleService`](https://github.com/Jaspero/jms/blob/main/client/projects/cms/src/app/modules/dashboard/modules/module-instance/interfaces/single-service.interface.ts). 
+2. Provide the service in [`ModuleInstanceModule`](https://github.com/Jaspero/jms/blob/main/client/projects/cms/src/app/modules/dashboard/modules/module-instance/module-instance.module.ts) like so:
 ```ts
 {
   provide: 'exampleOverviewService',
