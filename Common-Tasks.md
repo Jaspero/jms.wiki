@@ -37,3 +37,17 @@ gcloud projects add-iam-policy-binding yourproject \
   --role roles/datastore.importExportAdmin
 ```
 3. Create a new storage bucket, you can do so [here](https://console.cloud.google.com/storage/browser). Make sure to call the bucket `[projectId]-bucket` and set it in the same region as the bucket you need to backup.  
+
+## Custom Services for Modules
+
+It's often useful to be able to use a different service for a particular module. By default for generating an overview view JMS uses [`DefaultOverviewService`]() and for the single view it uses [`DefaultSingleService`](). 
+You can follow the steps below in order to use a different service for either:
+1. Create a new service that implements either [`OverviewService`]() or [`SingleService`](). 
+2. Provide the service in [`ModuleInstanceModule`]() like so:
+```ts
+{
+  provide: 'exampleOverviewService',
+  useClass: ExampleOverviewService
+}
+```
+3. In your module define it under either `module.layout.overview.service` or `module.layout.instance.service`.
