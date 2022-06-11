@@ -21,6 +21,7 @@ JMS is a CMS based on Angular that is fully configurable through JSON schemas.
 ## Common Tasks
 
 - [Firestore Backup](https://github.com/Jaspero/jms/wiki/Common-Tasks#setting-up-firestore-backups)
+- [Custom Services for Modules](https://github.com/Jaspero/jms/wiki/Common-Tasks#custom-services-for-modules)
 
 ## Update Guide
 
