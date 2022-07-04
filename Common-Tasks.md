@@ -36,7 +36,7 @@ gcloud projects add-iam-policy-binding yourproject \
   --member serviceAccount:yourproject@appspot.gserviceaccount.com \
   --role roles/datastore.importExportAdmin
 ```
-3. Create a new storage bucket, you can do so [here](https://console.cloud.google.com/storage/browser). Make sure to call the bucket `[projectId]-bucket` and set it in the same region as the bucket you need to backup.  
+3. Create a new storage bucket, you can do so [here](https://console.cloud.google.com/storage/browser). Make sure to call the bucket `[projectId]-backup` and set it in the same region as the bucket you need to backup.  
 
 ## Custom Services for Modules
 
