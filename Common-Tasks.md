@@ -68,4 +68,8 @@ Add cors configuration for your storage bucket. The below is an example of how t
 ]
 ```
 
-Create a cors.json file with the above configuration and run gsutil cors set cors.json gs://jaspero-site.appspot.com, replacing jaspero-site with the name of the bucket you'll be using.
+Create a cors.json file with the above configuration and run the below command, replacing jaspero-site with the name of the bucket you'll be using.
+
+```bash
+gsutil cors set cors.json gs://jaspero-site.appspot.com
+```
