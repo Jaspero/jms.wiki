@@ -56,7 +56,7 @@ You can follow the steps below in order to use a different service for either:
 
 This isn't something that is needed by default for JMS, however if you ever need to make requests to firebase storage from a browser environment it is necessary to configure CORS.
 
-1. Add cors configuration for your storage bucket. The below is an example of how this looks for https://fireshop.jaspero.co/.
+Add cors configuration for your storage bucket. The below is an example of how this looks for https://fireshop.jaspero.co/.
 [
   {
     "origin": ["https://fireshop.jaspero.co/", "https://fireshop.admin.jaspero.co/"],
