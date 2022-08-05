@@ -51,3 +51,17 @@ You can follow the steps below in order to use a different service for either:
 }
 ```
 3. In your module define it under either `module.layout.overview.service` or `module.layout.instance.service`.
+
+## Firebase Storage CORS Configuration
+
+This isn't something that is needed by default for JMS, however if you ever need to make requests to firebase storage from a browser environment it is necessary to configure CORS.
+
+1. Add cors configuration for your storage bucket. The below is an example of how this looks for https://fireshop.jaspero.co/.
+[
+  {
+    "origin": ["https://fireshop.jaspero.co/", "https://fireshop.admin.jaspero.co/"],
+    "method": ["GET"],
+    "maxAgeSeconds": 3600
+  }
+]
+Create a cors.json file with the above configuration and run gsutil cors set cors.json gs://jaspero-site.appspot.com, replacing jaspero-site with the name of the bucket you'll be using.
