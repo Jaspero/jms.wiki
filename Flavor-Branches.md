@@ -24,3 +24,11 @@ There are a number of caveats you need to be aware of when working with this fla
 - Web components are their own project in the branch in the folder `web-components`. When ever changing something there you'll need to run `build:elements` for it to take effect in the website and cms. This script builds the elements and then copies them in to each project.
 - When adding new web components you'll need to add the script for it in `client\projects\cms\src\index.html` so that they are loaded for the CMS.
 - It's also important to always name the selector (e.g. `jpe-blog`) exactly how you name the file (e.g. `blog.js`) without the `jpe-` prefix. This is because of how the website project parses pages to determine which web components need to imported.
+
+## Static Webshop with Svelte [flavor/static-svelte-shop](https://github.com/Jaspero/jms/tree/flavor/static-svelte-shop)
+
+This is an extension on [flavor/static-svelte](https://github.com/Jaspero/jms/tree/flavor/static-svelte). It's a minimal functional shop. 
+
+- Products, Categories and tags
+- Carts, Orders, Invoices
+- Stripe integration
