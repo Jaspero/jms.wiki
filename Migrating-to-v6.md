@@ -1,6 +1,7 @@
 ## Significant Changes
 
 - This version includes the update of [@jaspero/form-builder](https://github.com/Jaspero/schema-forms) to version 5.4.0 which refactors how operations that need to happen on form builder save are performed. JMS makes heavy use of this feature.
+- The `authorization` property on modules has been depreciated and removed. Permissions are now controlled by a `permissions` object that lives on the `roles` collection.
 
 ## Migration Guide
 
