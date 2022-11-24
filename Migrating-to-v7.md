@@ -6,7 +6,7 @@
 
 When using any file field `image`, `file` or `gallery` any references to the file manager should be replaced. Example below:
 
-```json
+```js
 {
   photo: {
       label: 'PROFILE_IMAGE',
