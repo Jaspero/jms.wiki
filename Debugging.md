@@ -17,4 +17,5 @@ This error message is caused by using User Credentials when you setup the Cloud 
 
 1. Create a service account and set up the Cloud SDK to use the service account.
 2. Run the following command
+   
    `gcloud auth activate-service-account test@development-123456.iam.gserviceaccount.com --key-file=/fullpath/service-account.json`
